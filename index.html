@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beats By Mantu | Professional Makeup Artist</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header id="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <div class="logo-img">
+            <img src="images/logo.jpg" alt="Beats By Mantu Logo" style="max-width: 120px; height: auto; display: block;">
+          </div>
+          <div class="logo-text">
+            <h1 style="text-align: center;">BeatzByMantutule</h1>
+            <h4>Hair & Beauty Spa</h4>
+          </div>
+        </div>
+        <nav>
+          <ul class="nav-menu" id="nav-menu">
+            <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+            <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+          <div class="nav-toggle" id="nav-toggle">
+            
+          </div>
+        </nav>
+        <style>
+          .logo {
+            display: flex;
+            align-items: center;
+            gap: 100px;
+          }
+          nav {
+            position: relative;
+          }
+          .nav-menu {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            align-items: center;
+            transition: max-height 0.3s ease;
+          }
+          .nav-toggle {
+            display: none;
+            font-size: 2rem;
+            cursor: pointer;
+            margin-left: 20px;
+          }
+          @media (max-width: 900px) {
+            .logo {
+              gap: 30px;
+            }
+            .nav-menu {
+              flex-direction: column;
+              position: absolute;
+              top: 100%;
+              left: 0;
+              right: 0;
+              background: #fff;
+              max-height: 0;
+              overflow: hidden;
+              width: 100vw;
+              box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+              z-index: 100;
+            }
+            .nav-menu.active {
+              max-height: 400px;
+              padding: 20px 0;
+            }
+            .nav-toggle {
+              display: block;
+            }
+          }
+        </style>
+        <script>
+          // Responsive nav toggle
+          document.addEventListener('DOMContentLoaded', function () {
+            const navToggle = document.getElementById('nav-toggle');
+            const navMenu = document.getElementById('nav-menu');
+            navToggle.addEventListener('click', function () {
+              navMenu.classList.toggle('active');
+            });
+            // Optional: close nav when a link is clicked (on mobile)
+            navMenu.querySelectorAll('.nav-link').forEach(link => {
+              link.addEventListener('click', () => {
+                if (window.innerWidth <= 900) {
+                  navMenu.classList.remove('active');
+                }
+              });
+            });
+          });
+        </script>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-subtitle">Professional Hair & Make Up Artist</div>
+        <h1 class="hero-title">Your big day to shine <span>in style</span></h1>
+        <p class="hero-text">Come let's joosh you up, so take the opportunity to schedule your date and experience the luxury you deserve.</p>
+        <a href="https://wa.me/27656715794" target="_blank" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+          <i class="fab fa-whatsapp"></i> Schedule Your Time
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>About Me</h2>
+        <p>Get to know the artist behind the beauty</p>
+      </div>
+      <div class="about-content">
+        <div class="about-image">
+          <a href="images/home-page1.jpg"><img src="images/home-page1.jpg"></a>
+        </div>
+        <div class="about-text">
+          <h3>Where Beauty Meets Artistry</h3>
+          <p>I'm Mantu, a passionate makeup artist with over 5 years of experience transforming clients into their most beautiful selves. My journey began in Pretoria, where I discovered my love for enhancing natural beauty through the art of makeup.</p>
+          <p>Specializing in bridal, event, and editorial makeup, I believe every face is a canvas waiting to be perfected. My approach combines technical skill with creative vision to create looks that are both stunning and uniquely tailored to each client.</p>
+          <p>Whether you're preparing for your wedding day, a special event, or just want to learn makeup techniques, I'm here to help you look and feel your absolute best.</p>
+          <div class="signature">Mantutule</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-title">
+        <h2>My Services</h2>
+        <p>Professional makeup services tailored to your needs</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3>Bridal Makeup</h3>
+          <p>Look radiant on your special day with our premium bridal packages including trials and touch-ups.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-star"></i>
+          </div>
+          <h3>Hair Installation</h3>
+          <p>Be Red carpet ready in just a few hours.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3>Makeup Lessons</h3>
+          <p>Personalized lessons to master everyday looks or special occasion techniques at your own pace.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-title">
+        <h2>My Portfolio</h2>
+        <p>Capturing moments of transformation</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <a href="images/1000491596 (1).jpg"><img src="images/1000491596 (1).jpg"></a>
+        </div>
+        <div class="gallery-item">
+          <a href="images/1000491597.jpg"><img src="images/1000491597.jpg"></a>
+        </div>
+        <div class="gallery-item">
+          <a href="images/1000491602.jpg"><img src="images/1000491602.jpg"></a>
+        </div>
+        <div class="gallery-item">
+          <a href="images/1000491599.jpg"><img src="images/1000491599.jpg"></a>
+        </div>
+        <div class="gallery-item">
+          <a href="images/1000491565.jpg"><img src="images/1000491565.jpg"></a>
+        </div>
+        <div class="gallery-item">
+          <a href="images/1000491603.jpg"><img src="images/1000491603.jpg"></a>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>Contact Me</h2>
+        <p>Get in touch to book your appointment</p>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info">
+            <h3 style="text-align: center;">Get In Touch</h3>
+          <div class="contact-detail">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-text">
+              <h4>Location</h4>
+              <p>mokopane, South Africa</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <div class="contact-text">
+              <h4>Phone</h4>
+              <p>0656715794</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-text">
+              <h4>Email</h4>
+              <p>tebogo.kekana89@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="contact-text">
+              <h4>Working Hours</h4>
+              <p>Mon-Fri: 9AM - 6PM<br>Sat: 10AM - 4PM</p>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h3>BeatzByMantutule</h3>
+          <p>Your premier destination for professional makeup artistry. Experience the perfect blend of beauty and style.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/share/19PJpUf4ZU/"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.tiktok.com/@tebogoseeknature?_t=ZS-8ynKVQGsZNP&_r=1"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div style="display: flex; justify-content: center; align-items: center;">
+  <div class="footer-col" style="text-align: center;">
+    <h3>Quick Links</h3>
+    <ul class="footer-links" style="list-style: none; padding: 0; display: inline-block; text-align: left;">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</div>
+        
+      <div class="copyright">
+        <p>&copy; 2025 BeatzByMantutule. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
